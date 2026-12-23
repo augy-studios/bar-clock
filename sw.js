@@ -1,10 +1,14 @@
-const CACHE = "barclock-offline-v1";
+const CACHE = "barclock-offline-v2";
 
 const ASSETS = [
   "/",
   "/index.html",
   "/style.css",
   "/app.js",
+  "/liquid-glass.css",
+  "/liquid-glass.js",
+  "/glass-page.js",
+  "/glass.js",
   "/barclockicon-192.png",
   "/barclockicon-512.png",
   "/favicon.ico",

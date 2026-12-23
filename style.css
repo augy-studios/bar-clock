@@ -148,6 +148,60 @@ body {
   outline: none;
 }
 
+#hud-right,
+#quality {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+#hud-right {
+  gap: 14px;
+}
+
+#quality span {
+  font-size: 11px;
+  color: var(--text);
+}
+
+#quality button {
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+#quality button.active {
+  background: rgba(136, 221, 136, 0.3);
+  border-color: rgba(136, 221, 136, 0.5);
+}
+
+/* Fit the added setting without squeezing the label. */
+#hud {
+  width: max-content;
+}
+
+#hud-label {
+  white-space: nowrap;
+}
+
+@media (max-width: 400px) {
+  #quality span {
+    display: none;
+  }
+}
+
+/* Liquid glass, per docs/liquid-glass-spec.md */
+#hud {
+  --lg-tint: rgba(232, 255, 232, 0.6);
+  --lg-frost: 10;
+}
+
 #corner-label {
   position: fixed;
   bottom: max(18px, env(safe-area-inset-bottom));

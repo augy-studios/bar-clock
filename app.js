@@ -408,6 +408,7 @@ function draw(now) {
     const frac = elapsed / CYCLE_MS;
     progressFill.style.strokeDashoffset = CIRC * (1 - frac);
 
+    window.liquidGlass?.frame(now); // straight after the drawing
     requestAnimationFrame(draw);
 }
 

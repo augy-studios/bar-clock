@@ -30,6 +30,7 @@
     <meta property="og:description" content="A simple bar clock app; view live time that looks like bars!" />
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Jua">
+    <link rel="stylesheet" href="/liquid-glass.css">
     <link rel="stylesheet" href="/style.css">
 
     <!-- Embed Image -->
@@ -56,6 +57,11 @@
         </div>
         <div id="hud-right">
             <span id="hud-mode-btn" role="button" tabindex="0" title="Toggle time / date">⇄</span>
+            <div id="quality" role="group" aria-label="Graphics quality">
+                <span>Graphics</span>
+                <button type="button" data-glass-quality="high" aria-pressed="true">High</button>
+                <button type="button" data-glass-quality="low" aria-pressed="false">Low</button>
+            </div>
         </div>
     </div>
 
@@ -66,6 +72,7 @@
     <div id="corner-label"></div>
 
     <script src="/app.js"></script>
+    <script type="module" src="/glass.js"></script>
 
     <script>
         if ('serviceWorker' in navigator) {
