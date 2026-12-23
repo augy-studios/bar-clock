@@ -3,6 +3,7 @@
 
 import { createLiquidGlass } from './liquid-glass.js';
 import { bindQuality, getQuality, onQuality } from './glass-page.js';
+import { startBlobs } from './glass-blobs.js';
 
 const glass = createLiquidGlass({
     source: () => document.getElementById('clock-canvas'),
@@ -12,6 +13,7 @@ const glass = createLiquidGlass({
 window.liquidGlass = glass;
 
 bindQuality();
+startBlobs();
 const follow = (quality) => glass.setEnabled(quality !== 'low');
 onQuality(follow);
 follow(getQuality());

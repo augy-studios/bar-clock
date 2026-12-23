@@ -1,4 +1,4 @@
-const CACHE = "barclock-offline-v2";
+const CACHE = "barclock-offline-v3";
 
 const ASSETS = [
   "/",
@@ -7,6 +7,7 @@ const ASSETS = [
   "/app.js",
   "/liquid-glass.css",
   "/liquid-glass.js",
+  "/glass-blobs.js",
   "/glass-page.js",
   "/glass.js",
   "/barclockicon-192.png",
